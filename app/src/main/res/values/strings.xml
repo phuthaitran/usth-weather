@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">USTH Weather</string>
-    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <!-- Date -->
     <string name="sun">Sun</string>
     <string name="mon">Mon</string>
     <string name="tue">Tue</string>
@@ -8,8 +8,10 @@
     <string name="thu">Thu</string>
     <string name="fri">Fri</string>
     <string name="sat">Sat</string>
+    <!-- Weather -->
     <string name="sunny">Sunny</string>
     <string name="sunny_overcast">Sunny Overcast</string>
+    <string name="cloudy">Cloudy</string>
     <string name="partly_cloudy">Partly Cloudy</string>
     <string name="mostly_cloudy">Mostly Cloudy</string>
     <string name="rain">Rain</string>
@@ -17,4 +19,7 @@
     <string name="scattered_showers">Scattered Showers</string>
     <string name="thunderstorms">Thunderstorms</string>
     <string name="scattered_thunderstorms">Scattered Thunderstorms</string>
+
+    <!-- City -->
+    <string name="hanoi">Hanoi</string>
 </resources>

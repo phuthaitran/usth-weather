@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">USTH Weather</string>
+    <string name="sun">Chủ Nhật</string>
+    <string name="mon">Thứ 2</string>
+    <string name="tue">Thứ 3</string>
+    <string name="wed">Thứ 4</string>
+    <string name="thu">Thứ 5</string>
+    <string name="fri">Thứ 6</string>
+    <string name="sat">Thứ 7</string>
+    <string name="sunny">Nắng</string>
+    <string name="sunny_overcast">Nắng nhiều mây</string>
+    <string name="cloudy">Có mây</string>
+    <string name="partly_cloudy">Ít mây</string>
+    <string name="mostly_cloudy">Nhiều mây</string>
+    <string name="rain">Mưa</string>
+    <string name="showers">Mưa rào</string>
+    <string name="scattered_showers">Mưa rào rải rác</string>
+    <string name="thunderstorms">Mưa dông</string>
+    <string name="scattered_thunderstorms">Mưa dông rải rác</string>
+    <string name="hanoi">Hà Nội</string>
+</resources>
