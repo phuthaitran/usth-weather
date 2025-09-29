@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".WeatherAndForecastFragment">
+
+    <LinearLayout
+        android:id="@+id/weather_and_forecast_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"> <!-- Important: Change to wrap_content -->
+
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/fragment_weather_view"
+            android:name="com.example.usthweather.WeatherFragment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" /> <!-- Or a specific height if WeatherFragment isn't meant to scroll its own content internally -->
+
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/fragment_forecast_view"
+            android:name="com.example.usthweather.ForecastFragment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" /> <!-- Or a specific height -->
+    </LinearLayout>
+
+</ScrollView>
